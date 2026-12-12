@@ -1,8 +1,8 @@
 {
- "version": "7.4",
- "download_url": "https://raw.githubusercontent.com/pomis123/Jarvis-Desktop-/main/releases/JARVIS_7_4.bat",
- "sha256": "318d66169c04981cadfcaf4a4cb0ee04bb28209860bdab4884302372b2eb254a",
- "size": 617366,
+ "version": "7.5",
+ "download_url": "https://raw.githubusercontent.com/pomis123/Jarvis-Desktop-/main/releases/JARVIS_7_5.bat",
+ "sha256": "26aaf6858a84424e9e064b9450c794832390d04ecb00f255a47a42485ea67c54",
+ "size": 617284,
  "notes": "",
- "datum": "2026-12-12 15:27"
+ "datum": "2026-12-12 15:40"
 }
